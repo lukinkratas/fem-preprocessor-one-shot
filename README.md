@@ -10,3 +10,6 @@
 | kimi-k3 | OpenCode | | |
 | deepseek | pi | | |
 
+### Pics
+
+can be found in /doc folder
